@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UX Case Study | Design Thinking Process</title>
+    <meta name="description" content="A comprehensive UX case study showcasing the design thinking process, from problem discovery to final UI implementation.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Cursor Follower -->
+    <div class="cursor-follower"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <span class="logo-icon">◈</span>
+            <span class="logo-text">UX Case Study</span>
+        </div>
+        <div class="nav-links">
+            <a href="#problem" class="nav-link">Problem</a>
+            <a href="#persona" class="nav-link">Persona</a>
+            <a href="#painpoints" class="nav-link">Pain Points</a>
+            <a href="#wireframe" class="nav-link">Wireframe</a>
+            <a href="#comparison" class="nav-link">Before/After</a>
+            <a href="#results" class="nav-link">Results</a>
+        </div>
+        <div class="nav-progress">
+            <div class="progress-bar"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                UX Case Study 2024
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Redesigning the</span>
+                <span class="title-line gradient-text">Banking Experience</span>
+            </h1>
+            <p class="hero-subtitle">
+                A personal project redesigning a complex banking app to be more intuitive. 
+                Focusing on solving navigation issues and improving the daily experience.
+            </p>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="47">0</span>
+                    <span class="stat-label">% Satisfaction ↑</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="12">0</span>
+                    <span class="stat-label">Weeks Duration</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="15">0</span>
+                    <span class="stat-label">User Interviews</span>
+                </div>
+            </div>
+            
+            <div class="hero-cta">
+                <a href="#problem" class="btn-primary">
+                    <span>Explore Process</span>
+                    <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#results" class="btn-secondary">View Results</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="section problem-section" id="problem">
+        <div class="section-header">
+            <span class="section-number">01</span>
+            <h2 class="section-title">The Problem</h2>
+            <p class="section-subtitle">Understanding what needed to change</p>
+        </div>
+        
+        <div class="problem-content">
+            <div class="problem-statement">
+                <div class="quote-mark">"</div>
+                <blockquote>
+                    Users were abandoning the mobile banking app at an alarming rate. 
+                    62% of users who downloaded the app never completed their first transaction.
+                </blockquote>
+                <div class="quote-source">— initial Research Findings</div>
+            </div>
+            
+            <div class="problem-metrics">
+                <div class="metric-card" data-note="This was the main problem I wanted to solve first">
+                    <div class="metric-icon">📉</div>
+                    <div class="metric-value">62%</div>
+                    <div class="metric-label">Drop-off Rate</div>
+                    <div class="thought-bubble">
+                        <span class="bubble-icon">💭</span>
+                    </div>
+                </div>
+                <div class="metric-card" data-note="I found that most frustration happened during onboarding">
+                    <div class="metric-icon">⏱️</div>
+                    <div class="metric-value">8.5 min</div>
+                    <div class="metric-label">Avg. Task Time</div>
+                    <div class="thought-bubble">
+                        <span class="bubble-icon">💭</span>
+                    </div>
+                </div>
+                <div class="metric-card" data-note="App store reviews pointed to confusing navigation patterns">
+                    <div class="metric-icon">⭐</div>
+                    <div class="metric-value">2.3</div>
+                    <div class="metric-label">App Store Rating</div>
+                    <div class="thought-bubble">
+                        <span class="bubble-icon">💭</span>
+                    </div>
+                </div>
+                <div class="metric-card" data-note="Support tickets were costing the company significantly">
+                    <div class="metric-icon">📞</div>
+                    <div class="metric-value">3.2K</div>
+                    <div class="metric-label">Monthly Complaints</div>
+                    <div class="thought-bubble">
+                        <span class="bubble-icon">💭</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="problem-analysis">
+                <h3>Root Cause Analysis</h3>
+                <div class="analysis-tree">
+                    <div class="tree-node root">
+                        <span>High Abandonment</span>
+                    </div>
+                    <div class="tree-branches">
+                        <div class="tree-node branch" data-note="10-step onboarding was overwhelming">
+                            <span>Complex Onboarding</span>
+                            <div class="thought-bubble"><span class="bubble-icon">💭</span></div>
+                        </div>
+                        <div class="tree-node branch" data-note="Information architecture was based on internal structure, not user mental models">
+                            <span>Confusing Navigation</span>
+                            <div class="thought-bubble"><span class="bubble-icon">💭</span></div>
+                        </div>
+                        <div class="tree-node branch" data-note="Legacy design hadn't been updated in 5 years">
+                            <span>Outdated UI</span>
+                            <div class="thought-bubble"><span class="bubble-icon">💭</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Persona Section -->
+    <section class="section persona-section" id="persona">
+        <div class="section-header">
+            <span class="section-number">02</span>
+            <h2 class="section-title">User Personas</h2>
+            <p class="section-subtitle">Who I am designing for</p>
+        </div>
+        
+        <div class="persona-grid">
+            <!-- Persona 1 -->
+            <div class="persona-card" data-persona="primary">
+                <div class="persona-front">
+                    <div class="persona-avatar">
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-image">👩‍💼</div>
+                    </div>
+                    <div class="persona-badge primary">Primary User</div>
+                    <h3 class="persona-name">Sarah Chen</h3>
+                    <p class="persona-role">Marketing Manager, 32</p>
+                    <div class="persona-quote">"I just want to check my balance quickly during lunch break"</div>
+                    <div class="flip-hint">
+                        <span>Click to see details</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="persona-back">
+                    <h4>Goals</h4>
+                    <ul class="persona-goals">
+                        <li>Quick balance checks</li>
+                        <li>Easy money transfers</li>
+                        <li>Bill payment automation</li>
+                    </ul>
+                    <h4>Frustrations</h4>
+                    <ul class="persona-frustrations">
+                        <li>Too many steps for simple tasks</li>
+                        <li>Session timeouts during transactions</li>
+                        <li>Confusing terminology</li>
+                    </ul>
+                    <h4>Tech Comfort</h4>
+                    <div class="tech-level">
+                        <div class="tech-bar" style="--level: 75%"></div>
+                        <span>75%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Persona 2 -->
+            <div class="persona-card" data-persona="secondary">
+                <div class="persona-front">
+                    <div class="persona-avatar">
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-image">👴</div>
+                    </div>
+                    <div class="persona-badge secondary">Secondary User</div>
+                    <h3 class="persona-name">Robert Williams</h3>
+                    <p class="persona-role">Retired Teacher, 67</p>
+                    <div class="persona-quote">"The buttons are too small and I can't find where to pay bills"</div>
+                    <div class="flip-hint">
+                        <span>Click to see details</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="persona-back">
+                    <h4>Goals</h4>
+                    <ul class="persona-goals">
+                        <li>View pension deposits</li>
+                        <li>Pay utility bills</li>
+                        <li>Send money to grandchildren</li>
+                    </ul>
+                    <h4>Frustrations</h4>
+                    <ul class="persona-frustrations">
+                        <li>Small touch targets</li>
+                        <li>Complex navigation</li>
+                        <li>No clear help options</li>
+                    </ul>
+                    <h4>Tech Comfort</h4>
+                    <div class="tech-level">
+                        <div class="tech-bar" style="--level: 35%"></div>
+                        <span>35%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Persona 3 -->
+            <div class="persona-card" data-persona="tertiary">
+                <div class="persona-front">
+                    <div class="persona-avatar">
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-image">👨‍💻</div>
+                    </div>
+                    <div class="persona-badge tertiary">Power User</div>
+                    <h3 class="persona-name">Alex Rodriguez</h3>
+                    <p class="persona-role">Freelance Developer, 28</p>
+                    <div class="persona-quote">"I need advanced features but the app makes even basics hard"</div>
+                    <div class="flip-hint">
+                        <span>Click to see details</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="persona-back">
+                    <h4>Goals</h4>
+                    <ul class="persona-goals">
+                        <li>Manage multiple accounts</li>
+                        <li>Track expenses by category</li>
+                        <li>Export transaction data</li>
+                    </ul>
+                    <h4>Frustrations</h4>
+                    <ul class="persona-frustrations">
+                        <li>No batch transactions</li>
+                        <li>Limited customization</li>
+                        <li>No API access</li>
+                    </ul>
+                    <h4>Tech Comfort</h4>
+                    <div class="tech-level">
+                        <div class="tech-bar" style="--level: 95%"></div>
+                        <span>95%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pain Points Section -->
+    <section class="section painpoints-section" id="painpoints">
+        <div class="section-header">
+            <span class="section-number">03</span>
+            <h2 class="section-title">Pain Points</h2>
+            <p class="section-subtitle">Mapping the user journey</p>
+        </div>
+        
+        <div class="journey-map">
+            <div class="journey-timeline">
+                <div class="timeline-line"></div>
+                
+                <div class="journey-stage" data-emotion="frustrated">
+                    <div class="stage-dot"></div>
+                    <div class="stage-content">
+                        <div class="stage-emoji">😤</div>
+                        <h4>App Download</h4>
+                        <p>Large app size, slow download</p>
+                        <div class="stage-pain" data-note="The 150MB app size was causing issues on older devices">
+                            Pain Level: <span class="pain-level high">High</span>
+                            <div class="thought-bubble"><span class="bubble-icon">💭</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="journey-stage" data-emotion="confused">
+                    <div class="stage-dot"></div>
+                    <div class="stage-content">
+                        <div class="stage-emoji">😕</div>
+                        <h4>Onboarding</h4>
+                        <p>10-step verification process</p>
+                        <div class="stage-pain" data-note="I reduced this to 3 core steps with progressive disclosure">
+                            Pain Level: <span class="pain-level critical">Critical</span>
+                            <div class="thought-bubble"><span class="bubble-icon">💭</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="journey-stage" data-emotion="lost">
+                    <div class="stage-dot"></div>
+                    <div class="stage-content">
+                        <div class="stage-emoji">😵</div>
+                        <h4>Navigation</h4>
+                        <p>Can't find basic features</p>
+                        <div class="stage-pain" data-note="Card sorting revealed users expected task-based navigation">
+                            Pain Level: <span class="pain-level critical">Critical</span>
+                            <div class="thought-bubble"><span class="bubble-icon">💭</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="journey-stage" data-emotion="anxious">
+                    <div class="stage-dot"></div>
+                    <div class="stage-content">
+                        <div class="stage-emoji">😰</div>
+                        <h4>Transaction</h4>
+                        <p>Unclear confirmation states</p>
+                        <div class="stage-pain" data-note="Added clear progress indicators and confirmation screens">
+                            Pain Level: <span class="pain-level medium">Medium</span>
+                            <div class="thought-bubble"><span class="bubble-icon">💭</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="journey-stage" data-emotion="happy">
+                    <div class="stage-dot"></div>
+                    <div class="stage-content">
+                        <div class="stage-emoji">😊</div>
+                        <h4>Completion</h4>
+                        <p>Task finally done</p>
+                        <div class="stage-pain">
+                            Pain Level: <span class="pain-level low">Low</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="emotion-graph">
+                <div class="graph-label">User Emotion</div>
+                <svg class="emotion-line" viewBox="0 0 500 100" preserveAspectRatio="none">
+                    <defs>
+                        <linearGradient id="emotionGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#ef4444"/>
+                            <stop offset="50%" style="stop-color:#f59e0b"/>
+                            <stop offset="100%" style="stop-color:#10b981"/>
+                        </linearGradient>
+                    </defs>
+                    <path class="emotion-path" d="M0,70 C50,80 100,90 150,85 S250,95 300,60 S400,30 500,20" stroke="url(#emotionGradient)" stroke-width="3" fill="none"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wireframe Section -->
+    <section class="section wireframe-section" id="wireframe">
+        <div class="section-header">
+            <span class="section-number">04</span>
+            <h2 class="section-title">Interactive Wireframe</h2>
+            <p class="section-subtitle">Click on elements to see design decisions</p>
+        </div>
+        
+        <div class="wireframe-container">
+            <div class="wireframe-phone">
+                <div class="phone-notch"></div>
+                <div class="wireframe-screen">
+                    <!-- Status Bar -->
+                    <div class="wire-element status-bar" data-annotation="Kept minimal to maximize content space. Time and battery only.">
+                        <div class="wire-time">9:41</div>
+                        <div class="wire-icons">
+                            <span>📶</span>
+                            <span>🔋</span>
+                        </div>
+                        <div class="hotspot"></div>
+                    </div>
+                    
+                    <!-- Header -->
+                    <div class="wire-element header" data-annotation="Personalized greeting creates emotional connection. Balance shown prominently as it's #1 user need.">
+                        <div class="wire-greeting">Good morning, Sarah</div>
+                        <div class="wire-balance">$12,450.00</div>
+                        <div class="hotspot"></div>
+                    </div>
+                    
+                    <!-- Quick Actions -->
+                    <div class="wire-element quick-actions" data-annotation="Top 4 actions based on usage data. Icons + labels for accessibility. Placed in thumb zone.">
+                        <div class="wire-action">
+                            <div class="action-icon">💸</div>
+                            <span>Send</span>
+                        </div>
+                        <div class="wire-action">
+                            <div class="action-icon">📥</div>
+                            <span>Request</span>
+                        </div>
+                        <div class="wire-action">
+                            <div class="action-icon">📄</div>
+                            <span>Bills</span>
+                        </div>
+                        <div class="wire-action">
+                            <div class="action-icon">📊</div>
+                            <span>Insights</span>
+                        </div>
+                        <div class="hotspot"></div>
+                    </div>
+                    
+                    <!-- Transaction List -->
+                    <div class="wire-element transactions" data-annotation="Recent transactions shown with clear categories. Amount color-coded (green=income, red=expense).">
+                        <div class="wire-section-title">Recent Activity</div>
+                        <div class="wire-transaction">
+                            <div class="trans-icon">🛒</div>
+                            <div class="trans-details">
+                                <span class="trans-name">Grocery Store</span>
+                                <span class="trans-date">Today, 2:30 PM</span>
+                            </div>
+                            <span class="trans-amount expense">-$45.20</span>
+                        </div>
+                        <div class="wire-transaction">
+                            <div class="trans-icon">💰</div>
+                            <div class="trans-details">
+                                <span class="trans-name">Salary Deposit</span>
+                                <span class="trans-date">Yesterday</span>
+                            </div>
+                            <span class="trans-amount income">+$3,500.00</span>
+                        </div>
+                        <div class="wire-transaction">
+                            <div class="trans-icon">☕</div>
+                            <div class="trans-details">
+                                <span class="trans-name">Coffee Shop</span>
+                                <span class="trans-date">Dec 20</span>
+                            </div>
+                            <span class="trans-amount expense">-$5.50</span>
+                        </div>
+                        <div class="hotspot"></div>
+                    </div>
+                    
+                    <!-- Navigation Bar -->
+                    <div class="wire-element navbar" data-annotation="Bottom navigation follows platform conventions. 5 items max. Active state clearly visible.">
+                        <div class="nav-item active">
+                            <span class="nav-icon">🏠</span>
+                            <span>Home</span>
+                        </div>
+                        <div class="nav-item">
+                            <span class="nav-icon">💳</span>
+                            <span>Cards</span>
+                        </div>
+                        <div class="nav-item">
+                            <span class="nav-icon">📈</span>
+                            <span>Invest</span>
+                        </div>
+                        <div class="nav-item">
+                            <span class="nav-icon">⚙️</span>
+                            <span>Settings</span>
+                        </div>
+                        <div class="hotspot"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Annotation Panel -->
+            <div class="annotation-panel">
+                <div class="annotation-header">
+                    <span class="annotation-icon">💡</span>
+                    <h4>Design Decision</h4>
+                </div>
+                <div class="annotation-content">
+                    <p class="annotation-placeholder">Click on any element in the wireframe to see the design rationale behind it.</p>
+                </div>
+                <div class="annotation-footer">
+                    <span class="annotation-tip">💭 Decisions based on user feedback</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Comparison Section -->
+    <section class="section comparison-section" id="comparison">
+        <div class="section-header">
+            <span class="section-number">05</span>
+            <h2 class="section-title">Before & After</h2>
+            <p class="section-subtitle">Drag the slider to compare</p>
+        </div>
+        
+        <div class="comparison-container">
+            <div class="comparison-wrapper">
+                <!-- Before Side -->
+                <div class="comparison-side before">
+                    <div class="comparison-label">Before</div>
+                    <div class="comparison-phone">
+                        <div class="old-screen">
+                            <div class="old-header">
+                                <div class="old-logo">🏦 BANK</div>
+                                <div class="old-menu">☰</div>
+                            </div>
+                            <div class="old-welcome">Welcome back!</div>
+                            <div class="old-account-box">
+                                <div class="old-label">Checking Account</div>
+                                <div class="old-number">****4521</div>
+                                <div class="old-balance">Available: $12,450.00</div>
+                            </div>
+                            <div class="old-buttons">
+                                <button class="old-btn">Transfer</button>
+                                <button class="old-btn">Pay Bills</button>
+                                <button class="old-btn">Deposit</button>
+                                <button class="old-btn">More...</button>
+                            </div>
+                            <div class="old-nav">
+                                <span>Accounts</span>
+                                <span>Transfer</span>
+                                <span>Services</span>
+                                <span>More</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comparison-issues">
+                        <div class="issue-item">❌ Generic greeting</div>
+                        <div class="issue-item">❌ Cluttered layout</div>
+                        <div class="issue-item">❌ Hidden actions</div>
+                        <div class="issue-item">❌ No visual hierarchy</div>
+                    </div>
+                </div>
+                
+                <!-- Slider -->
+                <div class="comparison-slider">
+                    <div class="slider-line"></div>
+                    <div class="slider-handle">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M8 9l4-4 4 4M8 15l4 4 4-4"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <!-- After Side -->
+                <div class="comparison-side after">
+                    <div class="comparison-label">After</div>
+                    <div class="comparison-phone">
+                        <div class="new-screen">
+                            <div class="new-status">
+                                <span>9:41</span>
+                                <span>📶 🔋</span>
+                            </div>
+                            <div class="new-header">
+                                <div class="new-greeting">Good morning, Sarah ☀️</div>
+                                <div class="new-avatar">SC</div>
+                            </div>
+                            <div class="new-balance-card">
+                                <div class="new-label">Total Balance</div>
+                                <div class="new-amount">$12,450.00</div>
+                                <div class="new-trend">↑ 12.5% from last month</div>
+                            </div>
+                            <div class="new-actions">
+                                <div class="new-action">
+                                    <div class="action-circle">💸</div>
+                                    <span>Send</span>
+                                </div>
+                                <div class="new-action">
+                                    <div class="action-circle">📥</div>
+                                    <span>Request</span>
+                                </div>
+                                <div class="new-action">
+                                    <div class="action-circle">📄</div>
+                                    <span>Bills</span>
+                                </div>
+                                <div class="new-action">
+                                    <div class="action-circle">📊</div>
+                                    <span>Insights</span>
+                                </div>
+                            </div>
+                            <div class="new-transactions">
+                                <div class="new-section-title">Recent</div>
+                                <div class="new-transaction">
+                                    <span class="trans-emoji">🛒</span>
+                                    <div class="trans-info">
+                                        <span>Grocery Store</span>
+                                        <span class="time">2:30 PM</span>
+                                    </div>
+                                    <span class="trans-amt red">-$45.20</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="comparison-improvements">
+                        <div class="improvement-item">✅ Personalized experience</div>
+                        <div class="improvement-item">✅ Clean, focused UI</div>
+                        <div class="improvement-item">✅ Quick actions visible</div>
+                        <div class="improvement-item">✅ Clear visual hierarchy</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Toggle Switch -->
+            <div class="comparison-toggle">
+                <span class="toggle-label" data-side="before">Before</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="comparisonToggle">
+                    <span class="toggle-slider"></span>
+                </label>
+                <span class="toggle-label" data-side="after">After</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final UI Section -->
+    <section class="section final-section" id="final">
+        <div class="section-header">
+            <span class="section-number">06</span>
+            <h2 class="section-title">Final UI Design</h2>
+            <p class="section-subtitle">The polished, production-ready interface</p>
+        </div>
+        
+        <div class="final-showcase">
+            <div class="showcase-grid">
+                <div class="showcase-item main-screen">
+                    <div class="showcase-phone">
+                        <div class="phone-frame">
+                            <div class="final-screen home">
+                                <div class="final-status-bar">
+                                    <span>9:41</span>
+                                    <div class="status-icons">
+                                        <span>●●●●○</span>
+                                        <span>📶</span>
+                                        <span>🔋</span>
+                                    </div>
+                                </div>
+                                <div class="final-content">
+                                    <div class="user-header">
+                                        <div class="user-info">
+                                            <span class="greeting">Good morning</span>
+                                            <span class="user-name">Sarah Chen</span>
+                                        </div>
+                                        <div class="user-avatar-final">
+                                            <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='50' fill='%23667eea'/><text x='50' y='60' text-anchor='middle' fill='white' font-size='36' font-family='Arial'>SC</text></svg>" alt="User">
+                                        </div>
+                                    </div>
+                                    <div class="balance-display">
+                                        <span class="balance-label">Total Balance</span>
+                                        <span class="balance-value">$12,450.00</span>
+                                        <div class="balance-change positive">
+                                            <span class="change-arrow">↑</span>
+                                            <span>12.5% from last month</span>
+                                        </div>
+                                    </div>
+                                    <div class="action-grid">
+                                        <div class="action-btn"><span>💸</span>Send</div>
+                                        <div class="action-btn"><span>📥</span>Request</div>
+                                        <div class="action-btn"><span>📄</span>Pay</div>
+                                        <div class="action-btn"><span>📊</span>More</div>
+                                    </div>
+                                    <div class="transactions-section">
+                                        <div class="section-head">
+                                            <span>Recent Transactions</span>
+                                            <a href="#">See all</a>
+                                        </div>
+                                        <div class="transaction-item">
+                                            <div class="trans-icon-final">🛒</div>
+                                            <div class="trans-detail">
+                                                <span class="trans-title">Grocery Store</span>
+                                                <span class="trans-time">Today, 2:30 PM</span>
+                                            </div>
+                                            <span class="trans-amount-final negative">-$45.20</span>
+                                        </div>
+                                        <div class="transaction-item">
+                                            <div class="trans-icon-final">💰</div>
+                                            <div class="trans-detail">
+                                                <span class="trans-title">Salary Deposit</span>
+                                                <span class="trans-time">Yesterday</span>
+                                            </div>
+                                            <span class="trans-amount-final positive">+$3,500.00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="final-nav">
+                                    <div class="final-nav-item active">🏠<span>Home</span></div>
+                                    <div class="final-nav-item">💳<span>Cards</span></div>
+                                    <div class="final-nav-item">📈<span>Invest</span></div>
+                                    <div class="final-nav-item">⚙️<span>Settings</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="showcase-caption">Home Screen</div>
+                </div>
+                
+                <div class="showcase-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h4>Modern Design System</h4>
+                        <p>Consistent spacing, typography, and color palette throughout the app</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">♿</div>
+                        <h4>Accessible</h4>
+                        <p>WCAG 2.1 AA compliant with proper contrast ratios and touch targets</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚀</div>
+                        <h4>Performance</h4>
+                        <p>60fps animations and optimized load times under 3 seconds</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h4>Secure</h4>
+                        <p>Biometric authentication and encrypted data transmission</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="section results-section" id="results">
+        <div class="section-header">
+            <span class="section-number">07</span>
+            <h2 class="section-title">Results & Impact</h2>
+            <p class="section-subtitle">Measuring success with real data</p>
+        </div>
+        
+        <div class="results-content">
+            <div class="results-hero">
+                <div class="result-stat major">
+                    <div class="stat-circle">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="stat-bg" cx="50" cy="50" r="45"/>
+                            <circle class="stat-progress" cx="50" cy="50" r="45" style="--progress: 85"/>
+                        </svg>
+                        <div class="stat-value">
+                            <span class="counter" data-target="47">0</span>
+                            <span class="stat-unit">%</span>
+                        </div>
+                    </div>
+                    <div class="stat-info">
+                        <h3>User Satisfaction Increase</h3>
+                        <p>Based on user testing results</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-before-after">
+                        <div class="result-before">
+                            <span class="label">Before</span>
+                            <span class="value">62%</span>
+                        </div>
+                        <div class="result-arrow">→</div>
+                        <div class="result-after">
+                            <span class="label">After</span>
+                            <span class="value">18%</span>
+                        </div>
+                    </div>
+                    <h4>Drop-off Rate</h4>
+                    <div class="result-bar">
+                        <div class="bar-before" style="--width: 62%"></div>
+                        <div class="bar-after" style="--width: 18%"></div>
+                    </div>
+                </div>
+                
+                <div class="result-card">
+                    <div class="result-before-after">
+                        <div class="result-before">
+                            <span class="label">Before</span>
+                            <span class="value">8.5min</span>
+                        </div>
+                        <div class="result-arrow">→</div>
+                        <div class="result-after">
+                            <span class="label">After</span>
+                            <span class="value">2.1min</span>
+                        </div>
+                    </div>
+                    <h4>Task Completion Time</h4>
+                    <div class="result-bar">
+                        <div class="bar-before" style="--width: 85%"></div>
+                        <div class="bar-after" style="--width: 21%"></div>
+                    </div>
+                </div>
+                
+                <div class="result-card">
+                    <div class="result-before-after">
+                        <div class="result-before">
+                            <span class="label">Before</span>
+                            <span class="value">2.3⭐</span>
+                        </div>
+                        <div class="result-arrow">→</div>
+                        <div class="result-after">
+                            <span class="label">After</span>
+                            <span class="value">4.7⭐</span>
+                        </div>
+                    </div>
+                    <h4>App Store Rating</h4>
+                    <div class="star-rating">
+                        <span class="stars before">★★☆☆☆</span>
+                        <span class="stars after">★★★★★</span>
+                    </div>
+                </div>
+                
+                <div class="result-card">
+                    <div class="result-before-after">
+                        <div class="result-before">
+                            <span class="label">Before</span>
+                            <span class="value">3.2K</span>
+                        </div>
+                        <div class="result-arrow">→</div>
+                        <div class="result-after">
+                            <span class="label">After</span>
+                            <span class="value">890</span>
+                        </div>
+                    </div>
+                    <h4>Monthly Support Tickets</h4>
+                    <div class="result-bar">
+                        <div class="bar-before" style="--width: 100%"></div>
+                        <div class="bar-after" style="--width: 28%"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-section">
+                <div class="testimonial-card">
+                    <div class="testimonial-quote">"The new app feels like it was made specifically for me. I can finally manage my finances without frustration."</div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩‍💼</div>
+                        <div class="author-info">
+                            <span class="author-name">Sarah Chen</span>
+                            <span class="author-role">Beta Tester</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-bottom" style="margin-top: 0; padding-top: 0; border: none;">
+                <span>© 2024 UX Case Study. All rights reserved.</span>
+                <div class="footer-links">
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Behance</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Tooltip for hover notes -->
+    <div class="thought-tooltip" id="thoughtTooltip">
+        <div class="tooltip-content"></div>
+        <div class="tooltip-arrow"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
